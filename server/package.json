@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc && nodemon ./dist/index.js"
+    "build": "node init && tsc",
+    "dev": "node init && tsc && nodemon ./dist/index.js"
   },
   "keywords": [],
   "author": "",
